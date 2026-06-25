@@ -53,16 +53,10 @@ El proyecto ha evolucionado desde una versión básica con listado y detalle, ha
 
 ## 📷 Capturas de pantalla
 
-### 🟣 Pantalla Principal – Búsqueda y listado
+### 🟣 Pantalla Principal – Pantalla de Detalle
 <p align="center">
-  <img src="screenshots/main_list.png" width="250">
   <img src="screenshots/search.png" width="250">
-</p>
-
-### 🔵 Pantalla de Detalle – Información completa
-<p align="center">
-  <img src="screenshots/detail_top.png" width="250">
-  <img src="screenshots/detail_info.png" width="250">
+  <img src="screenshots/detail.png" width="250">
 </p>
 
 ---
