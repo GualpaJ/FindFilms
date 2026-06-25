@@ -1,4 +1,4 @@
-package com.javier.findfilms.Data
+package com.javier.findfilms.data
 
 import com.google.gson.annotations.SerializedName
 
@@ -11,11 +11,28 @@ data class Film(
     @SerializedName("Title") val title: String,
     @SerializedName("Year") val year: String,
     @SerializedName("Poster") val poster: String,
-    @SerializedName("Plot") val plot: String,
-    @SerializedName("Runtime") val runtime: String,
-    @SerializedName("Director") val director: String,
-    @SerializedName("Genre") val genre: String,
-    @SerializedName("Country") val country: String
+    @SerializedName("Plot") val plot: String = "No plot available",
+    @SerializedName("Runtime") val runtime: String = "N/A",
+    @SerializedName("Director") val director: String = "N/A",
+    @SerializedName("Genre") val genre: String = "N/A",
+    @SerializedName("Country") val country: String = "N/A",
+    // 🆕 NUEVOS CAMPOS
+    @SerializedName("Rated") val rated: String = "N/A",
+    @SerializedName("Released") val released: String = "N/A",
+    @SerializedName("Actors") val actors: String = "N/A",
+    @SerializedName("Writer") val writer: String = "N/A",
+    @SerializedName("Awards") val awards: String = "N/A",
+    @SerializedName("imdbRating") val imdbRating: String = "N/A",
+    @SerializedName("imdbVotes") val imdbVotes: String = "N/A",
+    @SerializedName("BoxOffice") val boxOffice: String = "N/A",
+    @SerializedName("Language") val language: String = "N/A",
+    @SerializedName("Type") val type: String = "movie",
+    @SerializedName("Ratings") val ratings: List<Rating>? = emptyList()
+)
+
+data class Rating(
+    @SerializedName("Source") val source: String,
+    @SerializedName("Value") val value: String
 )
 
 /* EJEMPLO
